@@ -24,8 +24,9 @@ The result is **stronger global geometry preservation**, improved denoising stab
 ##  Authors
 
 
+- **Vishnu Sinha** — Artificial Intelligence, IIT Gandhinagar 
 - **Harsh Kumar Jha** — Artificial Intelligence, IIT Gandhinagar  
-- **Vishnu Sinha** — Artificial Intelligence, IIT Gandhinagar  
+ 
 
 ###  Supervised By  
 **Prof. Shanmuganathan Raman**  
