@@ -1,4 +1,4 @@
-# **Latent-Conditioned Diffusion for 3D Point Cloud Denoising**
+# **Re-imagining Point Cloud Diffusion in Latent Space**
 ### CS 299 — Semester Project | Indian Institute of Technology Gandhinagar
 
 <p align="center">
